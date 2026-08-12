@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASFOUR M&amp;R — Refractory Manufacturer since 1980</title>
+<meta name="description" content="Asfour for Mining & Refractories — leading refractory manufacturer in the Middle East & Africa, serving clients in 27+ countries since 1980.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;600;700;800;900&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#ffffff;
+  --char:#f2f5fa;
+  --char2:#e2e9f2;
+  --paper:#0d1b30;
+  --paper-dim:#4c5c72;
+  --ember:#ff7a1f;
+  --ember-deep:#c2530d;
+  --white-hot:#ffb066;
+  --clay:#28609b;
+  --steel:#5b7ca0;
+  --line:rgba(13,27,48,0.13);
+  --radius:2px;
+  --disp:'Big Shoulders Display',sans-serif;
+  --body:'IBM Plex Sans',sans-serif;
+  --mono:'IBM Plex Mono',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  background:var(--ink);
+  color:var(--paper);
+  font-family:var(--body);
+  font-size:16px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+body::before{
+  content:"";
+  position:fixed;inset:0;
+  pointer-events:none;
+  z-index:2000;
+  opacity:.025;
+  mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+a{color:inherit;text-decoration:none;}
+img{max-width:100%;display:block;}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+::selection{background:var(--ember);color:var(--ink);}
+
+/* scroll heat rail */
+.heat-rail{
+  position:fixed;left:0;top:0;bottom:0;width:5px;z-index:1500;
+  background:linear-gradient(180deg,#ffd9a0,var(--ember) 35%,var(--ember-deep) 70%,var(--paper) 100%);
+}
+.heat-rail__marker{
+  position:absolute;left:-3px;width:11px;height:11px;border-radius:50%;
+  background:var(--paper);box-shadow:0 0 10px 2px var(--white-hot);
+  transform:translateY(-50%);transition:top .08s linear;
+  top:0;
+}
+
+/* nav */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  background:rgba(255,255,255,0.88);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 32px 14px 42px;max-width:1180px;margin:0 auto;
+}
+.brand{
+  display:flex;align-items:center;gap:12px;
+}
+.brand img{height:42px;width:auto;display:block;}
+.brand-text{font-family:var(--disp);font-weight:800;font-size:1.3rem;letter-spacing:.02em;color:var(--paper);display:flex;flex-direction:column;line-height:1;}
+.brand-text small{font-family:var(--mono);font-size:.6rem;color:var(--ember);letter-spacing:.14em;font-weight:600;margin-top:4px;}
+nav ul{list-style:none;display:flex;gap:30px;}
+nav a{
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--paper-dim);position:relative;padding-bottom:4px;
+}
+nav a:hover{color:var(--ember);}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);color:var(--paper);width:38px;height:38px;font-family:var(--mono);}
+
+/* eyebrow / spec label */
+.spec-label{
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--ember);display:flex;align-items:center;gap:10px;margin-bottom:18px;
+}
+.spec-label::before{content:"";width:26px;height:1px;background:var(--ember);display:inline-block;}
+
+h1,h2,h3,h4{font-family:var(--disp);font-weight:800;letter-spacing:.01em;line-height:1.02;text-transform:uppercase;}
+h2{font-size:clamp(2rem,4.2vw,3.4rem);}
+h3{font-size:clamp(1.3rem,2.2vw,1.7rem);}
+em{font-style:normal;color:var(--ember);}
+p{color:var(--paper-dim);}
+.section{padding:120px 0;position:relative;border-bottom:1px solid var(--line);}
+.section--tight{padding:90px 0;}
+
+/* HERO */
+.hero{
+  min-height:100vh;display:flex;flex-direction:column;justify-content:center;
+  padding-top:140px;padding-bottom:60px;position:relative;
+  background:
+    radial-gradient(ellipse 900px 500px at 78% 10%, rgba(255,122,31,0.18), transparent 60%),
+    var(--ink);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:end;}
+.hero-tag{font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin-bottom:22px;display:block;}
+.hero h1{
+  font-size:clamp(2.6rem,6vw,5.2rem);
+  text-transform:uppercase;
+  color:var(--paper);
+}
+.hero p.lead{
+  font-size:1.08rem;max-width:46ch;margin-top:28px;color:var(--paper-dim);
+}
+.hero-cta{display:flex;gap:16px;margin-top:38px;}
+.btn{
+  font-family:var(--mono);font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;
+  padding:15px 26px;border:1px solid var(--line);display:inline-block;transition:.2s;
+}
+.btn--solid{background:var(--ember);color:#ffffff;border-color:var(--ember);font-weight:600;}
+.btn--solid:hover{background:var(--ember-deep);border-color:var(--ember-deep);}
+.btn--ghost:hover{border-color:var(--ember);color:var(--ember);}
+
+/* gauge */
+.gauge{border:1px solid var(--line);padding:26px 26px 22px;background:rgba(13,27,48,.025);}
+.gauge-head{display:flex;justify-content:space-between;font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--paper-dim);margin-bottom:14px;}
+.gauge-bar{height:14px;width:100%;border-radius:1px;
+  background:linear-gradient(90deg,#c7d3e2 0%, var(--clay) 30%, var(--ember) 62%, #ffd9a0 100%);
+  position:relative;
+}
+.gauge-bar::after{
+  content:"";position:absolute;top:-5px;left:83%;width:2px;height:24px;background:var(--paper);
+  box-shadow:0 0 8px 2px var(--white-hot);
+}
+.gauge-ticks{display:flex;justify-content:space-between;font-family:var(--mono);font-size:.62rem;color:var(--paper-dim);margin-top:10px;letter-spacing:.05em;}
+.gauge-foot{margin-top:20px;font-size:.85rem;color:var(--paper-dim);}
+.gauge-foot b{color:var(--paper);font-weight:600;}
+
+/* stat strip */
+.stat-strip{border-top:1px solid var(--line);}
+.stat-strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);}
+.stat{padding:38px 0;border-left:1px solid var(--line);padding-left:28px;}
+.stat:first-child{border-left:none;padding-left:0;}
+.stat .n{font-family:var(--disp);font-weight:800;font-size:clamp(2rem,3.6vw,3.1rem);color:var(--ember);}
+.stat .l{font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--paper-dim);margin-top:6px;}
+
+/* PRODUCTS */
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:48px;}
+.tab{
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;
+  padding:11px 20px;border:1px solid var(--line);cursor:pointer;color:var(--paper-dim);background:transparent;
+  transition:.2s;
+}
+.tab.active,.tab:hover{border-color:var(--ember);color:var(--ember);}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+.card{background:var(--ink);padding:32px 28px;min-height:220px;display:flex;flex-direction:column;transition:.2s;}
+.card:hover{background:var(--char);}
+.card .idx{font-family:var(--mono);font-size:.66rem;color:var(--clay);letter-spacing:.1em;margin-bottom:14px;}
+.card h4{font-size:1.15rem;text-transform:none;letter-spacing:0;font-weight:700;color:var(--paper);margin-bottom:10px;}
+.card p{font-size:.9rem;flex:1;}
+.card ul{margin-top:12px;padding-left:18px;font-size:.85rem;color:var(--paper-dim);}
+.card .tag-row{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px;}
+.card .tag{font-family:var(--mono);font-size:.62rem;border:1px solid var(--line);padding:3px 8px;color:var(--clay);}
+.product-hide{display:none !important;}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start;}
+.about-grid p.lead{font-size:1.3rem;color:var(--paper);font-family:var(--body);font-weight:400;line-height:1.5;}
+.industry-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;}
+.chip{font-family:var(--mono);font-size:.72rem;padding:9px 16px;border:1px solid var(--line);color:var(--paper-dim);}
+.est-box{border:1px solid var(--line);padding:26px;margin-top:0;}
+.est-box .yr{font-family:var(--disp);font-size:3rem;color:var(--ember);font-weight:800;line-height:1;}
+.est-box p{font-size:.9rem;margin-top:12px;}
+.about-photo{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--line);margin-bottom:26px;}
+
+/* MISSION / VISION cards */
+.mv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:70px;}
+.mv-card{background:var(--ink);padding:34px 30px;}
+.mv-card .kicker{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;color:var(--clay);text-transform:uppercase;margin-bottom:16px;}
+.mv-card h3{margin-bottom:12px;}
+.mv-card p{font-size:.9rem;}
+
+/* timeline */
+.timeline{position:relative;padding-left:2px;}
+.timeline::before{content:"";position:absolute;left:78px;top:8px;bottom:8px;width:1px;background:var(--line);}
+.t-row{display:grid;grid-template-columns:78px 1fr;gap:0;position:relative;padding:26px 0;border-top:1px solid var(--line);}
+.t-row:first-child{border-top:none;}
+.t-year{font-family:var(--mono);font-size:.82rem;color:var(--ember);position:relative;}
+.t-year::before{content:"";position:absolute;left:-2px;top:6px;width:9px;height:9px;border-radius:50%;background:var(--ember);box-shadow:0 0 0 4px var(--ink),0 0 8px 1px var(--ember);transform:translateX(74px);}
+.t-body h4{text-transform:none;letter-spacing:0;font-size:1.1rem;color:var(--paper);margin-bottom:6px;font-weight:700;}
+.t-body p{font-size:.9rem;max-width:60ch;}
+
+/* R&D */
+.rd-wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;}
+.rd-visual{aspect-ratio:4/3;border:1px solid var(--line);position:relative;overflow:hidden;background:var(--char);}
+.rd-visual svg{width:100%;height:100%;}
+
+/* world */
+.world-wrap{display:grid;grid-template-columns:.7fr 1.3fr;gap:60px;}
+.world-count{font-family:var(--disp);font-weight:900;font-size:clamp(4rem,9vw,7.5rem);color:var(--ember);line-height:.85;}
+.country-manifest{display:grid;grid-template-columns:repeat(3,1fr);gap:0;font-family:var(--mono);font-size:.82rem;}
+.country-manifest span{padding:9px 0;border-top:1px solid var(--line);color:var(--paper-dim);}
+.country-manifest span:nth-child(3n+1),
+.country-manifest span:nth-child(3n+2){padding-right:14px;}
+.country-manifest span::before{content:"— ";color:var(--clay);}
+
+/* clients */
+.client-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+.client-card{background:var(--ink);padding:28px 26px;}
+.client-card .kicker{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;color:var(--ember);text-transform:uppercase;margin-bottom:14px;}
+.client-card ul{list-style:none;font-size:.88rem;color:var(--paper-dim);}
+.client-card li{padding:5px 0;border-top:1px solid var(--line);}
+.client-card li:first-child{border-top:none;}
+
+/* CEO */
+.ceo-wrap{display:grid;grid-template-columns:.4fr 1.6fr;gap:60px;align-items:start;}
+.ceo-mark{font-family:var(--disp);font-size:7rem;color:var(--ember-deep);line-height:1;}
+.ceo-photo{width:100%;aspect-ratio:1/1;object-fit:cover;border:1px solid var(--line);margin-top:20px;}
+.ceo-quote{font-family:var(--body);font-size:1.35rem;color:var(--paper);font-weight:400;line-height:1.6;}
+.ceo-quote p{color:var(--paper);margin-bottom:24px;}
+.ceo-sig{margin-top:30px;font-family:var(--mono);font-size:.78rem;letter-spacing:.06em;color:var(--clay);text-transform:uppercase;}
+
+/* team */
+.team-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+.team-card{background:var(--ink);padding:34px 30px;}
+.team-card .role{font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ember);margin-bottom:8px;}
+.team-card h4{text-transform:none;letter-spacing:0;font-size:1.25rem;color:var(--paper);font-weight:700;margin-bottom:12px;}
+.team-card p{font-size:.88rem;}
+.team-card blockquote{font-size:.95rem;color:var(--paper);font-style:italic;border-left:2px solid var(--ember);padding-left:16px;margin-top:6px;}
+
+/* contact */
+.contact-wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:70px;}
+.contact-lead{font-size:1.8rem;font-family:var(--disp);text-transform:uppercase;color:var(--paper);font-weight:700;max-width:14ch;}
+.contact-detail{margin-top:34px;}
+.contact-detail .k{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:6px;}
+.contact-detail .v{font-size:.95rem;color:var(--paper-dim);margin-bottom:26px;}
+.contact-detail a.v{color:var(--paper);}
+.mail-link{font-family:var(--disp);font-weight:800;font-size:clamp(1.6rem,3vw,2.4rem);color:var(--ember);text-transform:none;letter-spacing:0;border-bottom:2px solid var(--ember);padding-bottom:6px;display:inline-block;}
+.mail-link:hover{color:var(--ember-deep);border-color:var(--ember-deep);}
+
+footer{padding:34px 0;}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--paper-dim);}
+footer .foot-brand{display:flex;align-items:center;gap:10px;}
+footer .foot-brand img{height:24px;width:auto;}
+
+/* infographics */
+.chart-panel{border:1px solid var(--line);padding:28px;background:var(--char);}
+.chart-panel .chart-title{font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--paper-dim);margin-bottom:20px;}
+.donut-wrap{display:flex;align-items:center;gap:24px;}
+.donut-wrap svg{flex-shrink:0;}
+.donut-legend{display:flex;flex-direction:column;gap:10px;font-family:var(--mono);font-size:.76rem;}
+.donut-legend li{list-style:none;display:flex;align-items:center;gap:10px;color:var(--paper-dim);}
+.donut-legend .sw{width:10px;height:10px;flex-shrink:0;}
+.donut-legend b{color:var(--paper);font-weight:600;}
+.bar-chart{display:flex;flex-direction:column;gap:18px;}
+.bar-row .bar-label{display:flex;justify-content:space-between;font-family:var(--mono);font-size:.76rem;color:var(--paper-dim);margin-bottom:6px;}
+.bar-row .bar-label b{color:var(--paper);}
+.bar-track{height:10px;background:var(--char2);position:relative;}
+.bar-fill{height:100%;background:linear-gradient(90deg,var(--clay),var(--ember));}
+
+.products-layout{display:grid;grid-template-columns:1fr .55fr;gap:60px;align-items:start;}
+
+/* whatsapp FAB */
+.wa-fab{
+  position:fixed;right:26px;bottom:26px;z-index:1600;
+  width:58px;height:58px;border-radius:50%;
+  background:#25D366;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 6px 20px rgba(37,211,102,.45);
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+.wa-fab:hover{transform:scale(1.08);box-shadow:0 8px 26px rgba(37,211,102,.55);}
+.wa-fab svg{width:30px;height:30px;}
+.wa-fab::before{
+  content:"";position:absolute;inset:0;border-radius:50%;
+  background:#25D366;opacity:.55;
+  animation:waPulse 2.2s ease-out infinite;
+  z-index:-1;
+}
+@keyframes waPulse{
+  0%{transform:scale(1);opacity:.55;}
+  100%{transform:scale(1.9);opacity:0;}
+}
+@media(max-width:920px){
+  .products-layout{grid-template-columns:1fr;}
+  .wa-fab{right:18px;bottom:18px;width:52px;height:52px;}
+}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease;}
+.reveal.in{opacity:1;transform:translateY(0);}
+
+@media(max-width:920px){
+  .hero-grid,.about-grid,.rd-wrap,.world-wrap,.ceo-wrap,.contact-wrap{grid-template-columns:1fr;}
+  .mv-grid,.card-grid,.team-grid,.client-grid{grid-template-columns:1fr;}
+  .stat-strip .wrap{grid-template-columns:repeat(2,1fr);}
+  .stat{border-left:none;padding-left:0;border-top:1px solid var(--line);padding-top:24px;}
+  .stat:nth-child(odd){padding-right:20px;}
+  nav ul{display:none;}
+  .nav-toggle{display:block;}
+  .country-manifest{grid-template-columns:repeat(2,1fr);}
+  .heat-rail{width:3px;}
+}
+</style>
+</head>
+<body>
+
+<div class="heat-rail"><div class="heat-rail__marker" id="railMarker"></div></div>
+
+<header>
+  <div class="nav">
+    <div class="brand">
+      <img src="https://asfourmr.com/wp-content/uploads/2024/01/cropped-456-1-1-270x270.png" alt="Asfour M&amp;R logo">
+      <span class="brand-text">ASFOUR M&amp;R <small>REF·1980</small></span>
+    </div>
+    <nav><ul>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#timeline">Timeline</a></li>
+      <li><a href="#world">World</a></li>
+      <li><a href="#clients">Clients</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-tag">Est. 1980 · Helwan, Egypt</span>
+        <h1 class="reveal">One of the largest &amp; most reputable producers of <em>refractory</em> products</h1>
+        <p class="lead reveal">Asfour for Mining &amp; Refractories supplies high-quality refractory raw materials, bricks, castables and mortars to the heavy industries that run at extreme heat — steel, cement, glass, and beyond.</p>
+        <div class="hero-cta reveal">
+          <a href="#products" class="btn btn--solid">View products</a>
+          <a href="#contact" class="btn btn--ghost">Talk to us</a>
+        </div>
+      </div>
+      <div class="gauge reveal">
+        <img src="https://asfourmr.com/wp-content/uploads/2024/02/DSC_3577-copy-scaled.jpg" alt="Asfour M&amp;R refractory production plant" style="width:100%;aspect-ratio:16/10;object-fit:cover;margin-bottom:22px;">
+        <div class="gauge-head"><span>Operating range</span><span>Refractory duty</span></div>
+        <div class="gauge-bar"></div>
+        <div class="gauge-ticks"><span>Ambient</span><span>High heat</span><span>Extreme</span><span>Molten</span></div>
+        <div class="gauge-foot">Built for the industries that run hottest — <b>steel, cement, glass &amp; non-ferrous</b> — since 1980.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="stat-strip">
+  <div class="wrap">
+    <div class="stat reveal"><div class="n">60,000t</div><div class="l">Annual capacity</div></div>
+    <div class="stat reveal"><div class="n">500+</div><div class="l">Skilled workers</div></div>
+    <div class="stat reveal"><div class="n">27+</div><div class="l">Countries served</div></div>
+    <div class="stat reveal"><div class="n">45yrs</div><div class="l">In operation</div></div>
+  </div>
+</div>
+
+<!-- PRODUCTS -->
+<section class="section" id="products">
+  <div class="wrap">
+    <span class="spec-label">Catalogue</span>
+    <h2 class="reveal" style="margin-bottom:40px;">Products &amp; solutions</h2>
+    <div class="products-layout">
+      <div>
+        <div class="tabs reveal">
+          <button class="tab active" data-filter="all">All</button>
+          <button class="tab" data-filter="shaped">Shaped</button>
+          <button class="tab" data-filter="unshaped">Unshaped</button>
+          <button class="tab" data-filter="raw">Raw material</button>
+          <button class="tab" data-filter="service">Service</button>
+        </div>
+
+        <div class="card-grid reveal" id="cardGrid">
+
+      <div class="card" data-cat="shaped"><div class="idx">SHP · 01</div>
+        <h4>Alumina Dense Bricks</h4>
+        <p>Refractory ceramic material combining Alumina and Silica. Built for high temperature with low thermal conductivity. Used for lining furnaces, kilns, fireboxes, and fireplaces.</p>
+      </div>
+
+      <div class="card" data-cat="shaped"><div class="idx">SHP · 02</div>
+        <h4>Fire Clay Bricks</h4>
+        <p>The most widely used refractory brick: low thermal conductivity, good insulation, high resistance to thermal shock, abrasion &amp; chemical attack.</p>
+        <ul><li>Easy operation &amp; installation</li><li>Broad application range</li><li>Economic cost</li></ul>
+        <div class="tag-row"><span class="tag">25%–45% Alumina</span></div>
+      </div>
+
+      <div class="card" data-cat="shaped"><div class="idx">SHP · 03</div>
+        <h4>High Alumina Bricks</h4>
+        <p>High temperature performance with high corrosion and wear resistance, high bulk density, and low iron content. Used across mining, metallurgy, cement, chemical, refinery, and refractory industries.</p>
+      </div>
+
+      <div class="card" data-cat="shaped"><div class="idx">SHP · 04</div>
+        <h4>Light Weight Bricks</h4>
+        <p>A fraction of the weight of concrete and clay bricks — faster, easier construction without compromising structural requirements, and safer for bricklayers. Used in hobby kilns and hot-face furnace linings.</p>
+      </div>
+
+      <div class="card" data-cat="shaped"><div class="idx">SHP · 05</div>
+        <h4>Acid Resistant Bricks</h4>
+        <p>Chemically resistant and thermally durable, composed of high Silica Shale, fired at very high temperatures. Operate in environments up to 450°F. Used for acid-proof storage tanks, chemical plants, and heavy-duty flooring.</p>
+      </div>
+
+      <div class="card" data-cat="shaped"><div class="idx">SHP · 06</div>
+        <h4>Cordierite–Mullite Bricks</h4>
+        <p>Aluminum materials combined with Cordierite or Mullite for high compressional strength, thermal shock resistance, and low thermal expansion. Ideal for hot-blast stoves, kiln roofing tiles, and tunnel kiln cart assembly.</p>
+      </div>
+
+      <div class="card" data-cat="unshaped"><div class="idx">UNS · 01</div>
+        <h4>Traditional Castables</h4>
+        <p>High strength, permeability and erosion resistance, superior mechanical properties. Commonly line ceilings and walls of CFB boiler furnaces.</p>
+      </div>
+
+      <div class="card" data-cat="unshaped"><div class="idx">UNS · 02</div>
+        <h4>Low Cement Castables</h4>
+        <p>High refractoriness and long service life with reduced material consumption. Used extensively in steel foundries, aluminum furnaces, rotary kilns, and incinerators.</p>
+      </div>
+
+      <div class="card" data-cat="unshaped"><div class="idx">UNS · 03</div>
+        <h4>Light-Weight Castables</h4>
+        <p>Low viscosity with casting and vibration-molding options. Primarily used as insulation backup linings, and as working linings in non-contact areas.</p>
+      </div>
+
+      <div class="card" data-cat="unshaped"><div class="idx">UNS · 04</div>
+        <h4>Cordierite Castables</h4>
+        <p>Low thermal expansion and high thermal shock resistance. Commonly used in the kiln furniture industry.</p>
+      </div>
+
+      <div class="card" data-cat="unshaped"><div class="idx">UNS · 05</div>
+        <h4>Heat-Setting Mortars</h4>
+        <p>Set by application of heat above room temperature, at sintering (ceramic-bond formation) temperatures.</p>
+      </div>
+
+      <div class="card" data-cat="unshaped"><div class="idx">UNS · 06</div>
+        <h4>Air-Setting Mortars</h4>
+        <p>Require tempering with water to reach the desired consistency, followed by air-drying for a strong-joint, near-monolithic framework.</p>
+      </div>
+
+      <div class="card" data-cat="raw"><div class="idx">RAW · 01</div>
+        <h4>Chamotte — Sanitary-Ware grade</h4>
+        <p>Ground Chamotte with low thermal expansion, used as raw material within the sanitary-ware industry.</p>
+        <div class="tag-row"><span class="tag">500µ</span><span class="tag">300µ</span><span class="tag">250µ</span><span class="tag">200µ</span><span class="tag">125µ</span></div>
+      </div>
+
+      <div class="card" data-cat="raw"><div class="idx">RAW · 02</div>
+        <h4>Chamotte — Refractory grade</h4>
+        <p>Used for producing refractory bricks, castables, and mortars. Grain sizes are customizable.</p>
+        <div class="tag-row"><span class="tag">0–1mm</span><span class="tag">1–3mm</span><span class="tag">3–5mm</span><span class="tag">5–10mm</span><span class="tag">0–40mm</span></div>
+      </div>
+
+      <div class="card" data-cat="service" style="grid-column:span 2;"><div class="idx">SRV · 01</div>
+        <h4>Post-Sale Installation</h4>
+        <p>As part of our commitment to our clients and excellence in refractory solutions, we offer a full operational installation service — widely recommended by our clients, as it ensures optimal kiln performance. Our technical team of dynamic engineers and technicians travels across borders to serve your facilities at your own convenience. We also offer the service stand-alone — installing non-Asfour M&amp;R products.</p>
+        <blockquote style="margin-top:14px;border-left:2px solid var(--ember);padding-left:16px;font-size:.88rem;color:var(--paper);font-style:italic;">"Asfour's installation service is incredibly rewarding. It involves a quick, efficient, and inexpensive operation that has guaranteed our kilns' successful performance for years after installation had been completed." — Nile Sugar Co.</blockquote>
+      </div>
+      </div>
+
+      <div class="chart-panel reveal">
+        <div class="chart-title">Catalogue mix · 15 product lines</div>
+        <div class="donut-wrap">
+          <svg width="150" height="150" viewBox="0 0 150 150">
+            <circle cx="75" cy="75" r="55" fill="none" stroke="#e2e9f2" stroke-width="20"/>
+            <circle cx="75" cy="75" r="55" fill="none" stroke="#ff7a1f" stroke-width="20"
+              stroke-dasharray="138.2 207.3" stroke-dashoffset="0" transform="rotate(-90 75 75)"/>
+            <circle cx="75" cy="75" r="55" fill="none" stroke="#28609b" stroke-width="20"
+              stroke-dasharray="138.2 207.3" stroke-dashoffset="-138.2" transform="rotate(-90 75 75)"/>
+            <circle cx="75" cy="75" r="55" fill="none" stroke="#5b7ca0" stroke-width="20"
+              stroke-dasharray="46.1 299.4" stroke-dashoffset="-276.4" transform="rotate(-90 75 75)"/>
+            <circle cx="75" cy="75" r="55" fill="none" stroke="#c2530d" stroke-width="20"
+              stroke-dasharray="23 322.5" stroke-dashoffset="-322.5" transform="rotate(-90 75 75)"/>
+            <text x="75" y="70" text-anchor="middle" font-family="'Big Shoulders Display',sans-serif" font-weight="800" font-size="30" fill="#0d1b30">15</text>
+            <text x="75" y="90" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" letter-spacing="1" fill="#4c5c72">LINES</text>
+          </svg>
+          <ul class="donut-legend">
+            <li><span class="sw" style="background:#ff7a1f;"></span>Shaped <b>6</b></li>
+            <li><span class="sw" style="background:#28609b;"></span>Unshaped <b>6</b></li>
+            <li><span class="sw" style="background:#5b7ca0;"></span>Raw material <b>2</b></li>
+            <li><span class="sw" style="background:#c2530d;"></span>Service <b>1</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <span class="spec-label">Who we are</span>
+      <h2>About Asfour M&amp;R</h2>
+      <div class="industry-list">
+        <span class="chip">Steel</span><span class="chip">Cement</span><span class="chip">Non-ferrous</span>
+        <span class="chip">Fertilizers</span><span class="chip">Ceramics</span><span class="chip">Sugar manufacturing</span>
+      </div>
+      <div class="est-box" style="margin-top:34px;">
+        <div class="yr">1980</div>
+        <p>Established — over 30 years' experience supplying refractory solutions to every refractory-consuming industry.</p>
+      </div>
+    </div>
+    <div class="reveal">
+      <img class="about-photo" src="https://asfourmr.com/wp-content/uploads/2024/02/Img40773-copy-1024x790.jpg" alt="Asfour M&amp;R manufacturing operations">
+      <p class="lead">Asfour for Mining and Refractories is a leading refractory manufacturer in the Middle East and Africa region. We offer various types of high-quality refractory raw materials and products.</p>
+      <p style="margin-top:22px;">We are active in over 20 countries, adding strategic value to large industrial groups worldwide.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE / VISION MISSION -->
+<section class="section" id="timeline">
+  <div class="wrap">
+    <span class="spec-label">Direction &amp; record</span>
+    <h2 class="reveal" style="margin-bottom:50px;">Vision, mission &amp; history</h2>
+
+    <div class="mv-grid reveal">
+      <div class="mv-card">
+        <div class="kicker">Vision</div>
+        <h3>Largest in the world</h3>
+        <p>Our determined people create solutions, build sophisticated products, and deliver excellence in service. We aspire to become the largest producers of refractories in the region, and ultimately, the world.</p>
+      </div>
+      <div class="mv-card">
+        <div class="kicker">Mission</div>
+        <h3>Exceed the spec</h3>
+        <p>We provide our global customers with the highest quality refractory products and solutions — taking client specifications seriously, and striving to exceed their expectations.</p>
+      </div>
+      <div class="mv-card">
+        <div class="kicker">Today</div>
+        <h3>Regional leader</h3>
+        <p>Asfour M&amp;R has become one of the largest refractory producers in the region, focused on sustainable growth across the MENA region and Europe.</p>
+      </div>
+    </div>
+
+    <div class="timeline reveal">
+      <div class="t-row"><div class="t-year">1980s</div><div class="t-body"><h4>The Egyptian Company for Refractories</h4><p>Established as the origin of what would become Asfour M&amp;R.</p></div></div>
+      <div class="t-row"><div class="t-year">2007</div><div class="t-body"><h4>Private ownership</h4><p>Shifts from government to private ownership as Asfour M&amp;R.</p></div></div>
+      <div class="t-row"><div class="t-year">Today</div><div class="t-body"><h4>Regional producer</h4><p>One of the largest refractory producers in the region.</p></div></div>
+      <div class="t-row"><div class="t-year">Ahead</div><div class="t-body"><h4>MENA &amp; Europe</h4><p>Expansion across MENA and Europe, aiming for regional leadership.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- R&D -->
+<section class="section section--tight" id="rd">
+  <div class="wrap rd-wrap">
+    <div class="reveal">
+      <span class="spec-label">Innovation</span>
+      <h2 style="margin-bottom:22px;">Research &amp; development</h2>
+      <p>Our R&amp;D section is the main fuel behind our growth in the last decade.</p>
+      <p style="margin-top:16px;">Our R&amp;D facilities comprise state-of-the-art technology which enables our personnel to innovate and respond promptly to our clients' rapidly changing requirements &amp; specifications.</p>
+      <p style="margin-top:16px;">It is our aim to increase our capital expenditure in R&amp;D even further in the year ahead.</p>
+    </div>
+    <div class="rd-visual reveal">
+      <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="rdg" x1="0" y1="1" x2="0" y2="0">
+            <stop offset="0%" stop-color="#28609b"/>
+            <stop offset="45%" stop-color="#ff7a1f"/>
+            <stop offset="100%" stop-color="#ffd9a0"/>
+          </linearGradient>
+        </defs>
+        <rect width="400" height="300" fill="#f2f5fa"/>
+        <g stroke="#dde5ef" stroke-width="1">
+          <line x1="0" y1="50" x2="400" y2="50"/><line x1="0" y1="100" x2="400" y2="100"/>
+          <line x1="0" y1="150" x2="400" y2="150"/><line x1="0" y1="200" x2="400" y2="200"/>
+          <line x1="0" y1="250" x2="400" y2="250"/>
+          <line x1="50" y1="0" x2="50" y2="300"/><line x1="100" y1="0" x2="100" y2="300"/>
+          <line x1="150" y1="0" x2="150" y2="300"/><line x1="200" y1="0" x2="200" y2="300"/>
+          <line x1="250" y1="0" x2="250" y2="300"/><line x1="300" y1="0" x2="300" y2="300"/>
+          <line x1="350" y1="0" x2="350" y2="300"/>
+        </g>
+        <polyline points="20,270 70,255 120,220 170,210 220,150 270,120 320,70 380,30" fill="none" stroke="url(#rdg)" stroke-width="3"/>
+        <circle cx="380" cy="30" r="5" fill="#ff7a1f"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- WORLD -->
+<section class="section" id="world">
+  <div class="wrap world-wrap">
+    <div class="reveal">
+      <span class="spec-label">Reach</span>
+      <h2 style="margin-bottom:8px;">Dealing with clients around the world</h2>
+      <div class="world-count">27+</div>
+      <p style="margin-top:10px;margin-bottom:30px;">Countries served across Europe, MENA, and beyond.</p>
+      <div class="chart-panel">
+        <div class="chart-title">Countries by region</div>
+        <div class="bar-chart">
+          <div class="bar-row">
+            <div class="bar-label"><span>MENA</span><b>15</b></div>
+            <div class="bar-track"><div class="bar-fill" style="width:100%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label"><span>Europe</span><b>10</b></div>
+            <div class="bar-track"><div class="bar-fill" style="width:66.6%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label"><span>Other</span><b>3</b></div>
+            <div class="bar-track"><div class="bar-fill" style="width:20%;"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="country-manifest reveal">
+      <span>Netherlands</span><span>Spain</span><span>Italy</span>
+      <span>Germany</span><span>Greece</span><span>England</span>
+      <span>Latvia</span><span>Portugal</span><span>Denmark</span>
+      <span>Poland</span><span>Algeria</span><span>Morocco</span>
+      <span>Tunisia</span><span>Libya</span><span>Sudan</span>
+      <span>Saudi Arabia</span><span>Turkey</span><span>Jordan</span>
+      <span>Syria</span><span>Iraq</span><span>Yemen</span>
+      <span>Pakistan</span><span>South Africa</span><span>Bahrain</span>
+      <span>Iran</span><span>Lebanon</span><span>Oman</span>
+      <span>Vietnam</span>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section class="section" id="clients">
+  <div class="wrap">
+    <span class="spec-label">Trust</span>
+    <h2 class="reveal" style="margin-bottom:44px;">Our clients</h2>
+
+    <div class="chart-panel reveal" style="margin-bottom:40px;">
+      <div class="chart-title">Clients by industry · 36 named partners</div>
+      <div class="bar-chart">
+        <div class="bar-row"><div class="bar-label"><span>Refractories</span><b>8</b></div><div class="bar-track"><div class="bar-fill" style="width:100%;"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><span>Cement</span><b>7</b></div><div class="bar-track"><div class="bar-fill" style="width:87.5%;"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><span>Sanitary Ware</span><b>6</b></div><div class="bar-track"><div class="bar-fill" style="width:75%;"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><span>Glass &amp; Kiln Cart</span><b>6</b></div><div class="bar-track"><div class="bar-fill" style="width:75%;"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><span>Construction, Sugar &amp; Other</span><b>5</b></div><div class="bar-track"><div class="bar-fill" style="width:62.5%;"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><span>Steel</span><b>4</b></div><div class="bar-track"><div class="bar-fill" style="width:50%;"></div></div></div>
+      </div>
+    </div>
+
+    <div class="client-grid reveal">
+      <div class="client-card">
+        <div class="kicker">Cement</div>
+        <ul><li>Italcementi Group</li><li>Lafarge</li><li>ASEC Cement</li><li>Arabian Cement</li><li>Cemex</li><li>Cimpor</li><li>Titan Cement UK</li></ul>
+      </div>
+      <div class="client-card">
+        <div class="kicker">Sanitary Ware</div>
+        <ul><li>Duravit</li><li>Ideal Standard</li><li>Rock</li><li>Lecico</li><li>Egyptian German Porcelain</li><li>Sanimed</li></ul>
+      </div>
+      <div class="client-card">
+        <div class="kicker">Steel</div>
+        <ul><li>Ezzsteel</li><li>Egyptian Steel</li><li>MKS</li><li>Beshay Steel</li></ul>
+      </div>
+      <div class="client-card">
+        <div class="kicker">Refractories</div>
+        <ul><li>Rheinbraun Baustoff / Rheinbaxe</li><li>Refratechnik</li><li>Skamol</li><li>EKW</li><li>Arcirefsa</li><li>Mathios Refractories</li><li>Cofermin Group</li><li>Refra-Tech</li></ul>
+      </div>
+      <div class="client-card">
+        <div class="kicker">Glass &amp; Kiln Cart</div>
+        <ul><li>Saint-Gobain</li><li>Kandil Glass</li><li>Nile Glass</li><li>Crystal Glass</li><li>SBMT</li><li>Leirimetal</li></ul>
+      </div>
+      <div class="client-card">
+        <div class="kicker">Construction, Sugar &amp; Other</div>
+        <ul><li>Orascom Construction</li><li>Petrojet</li><li>Nile Sugar</li><li>The Savola Group</li><li>Evergrow (Fertilisers)</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CEO -->
+<section class="section section--tight" id="leadership">
+  <div class="wrap ceo-wrap">
+    <div class="reveal">
+      <span class="spec-label">Leadership</span>
+      <div class="ceo-mark">&ldquo;</div>
+      <img class="ceo-photo" src="https://asfourmr.com/wp-content/uploads/2024/02/Img40773-copy-1024x790.jpg" alt="Eng. Mohamed Asfour, Chairman &amp; CEO">
+    </div>
+    <div class="reveal">
+      <h2 style="margin-bottom:26px;">Message from the CEO</h2>
+      <div class="ceo-quote">
+        <p>Asfour M&amp;R operates as a family with a passion exemplified in everything we do. Our people understand that our uniqueness is derived not just from our outstanding products and services, but also from our sense of collective unity in delivering such excellence.</p>
+        <p>To those who we serve, we will constantly try to strengthen our relationship to ensure that we do not have 'clients', but partners. To those who we have not yet had the pleasure to serve, we would certainly like to extend our services to your facilities and prove that we have the right mix of quality products and competitive prices.</p>
+        <p>Our growth, despite recent social, political and economic challenges, continues to prove our resilience in tough times. I believe Asfour M&amp;R can sustain this level of service quality by ensuring that customer satisfaction comes first on my agenda.</p>
+      </div>
+      <div class="ceo-sig">Eng. Mohamed Asfour — Chairman &amp; CEO</div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="section" id="team">
+  <div class="wrap">
+    <span class="spec-label">People</span>
+    <h2 class="reveal" style="margin-bottom:44px;">Our team</h2>
+    <div class="team-grid reveal">
+      <div class="team-card">
+        <div class="role">Chairman &amp; CEO</div>
+        <h4>Eng. Mohamed Asfour</h4>
+        <p>A mechanical engineer with over 30 years of professional experience in various manufacturing industries. Prior to acquiring Asfour M&amp;R, he helped establish a cutting-edge division for mechanical and maintenance workshops at Asfour Crystal. Today he drives Asfour M&amp;R's growth — 60,000+ tons of refractory material per year, produced by over 500 skilled workers — guided by Integrity, Justice, and Innovation.</p>
+      </div>
+      <div class="team-card">
+        <div class="role">Vice President</div>
+        <h4>Mr. Yassin Asfour</h4>
+        <p>Holds an MSc in Management, Organizations, and Governance from the London School of Economics. Prior experience spans consulting with PwC, advertising with M&amp;C Saatchi, and advisory roles with several start-ups. He runs the gradual managerial restructuring program that supports the organization's growth, believing success comes from sustainable growth, happy employees — and weekly corporate football matches.</p>
+      </div>
+      <div class="team-card">
+        <div class="role">Sales Section Head — MENA</div>
+        <h4>Mr. Mohamed Ahmed</h4>
+        <blockquote>"Markets in the region have been growing despite sociopolitical turbulence. Our strategy in MENA is to remain resilient in providing quality refractory material in a timely manner despite fluctuations in energy prices, inflation spikes, and currency instability."</blockquote>
+      </div>
+      <div class="team-card">
+        <div class="role">Sales Section Head — Europe</div>
+        <h4>Mr. Gamal Younis</h4>
+        <blockquote>"Our clients in the European market are more than partners. Our everlasting relationship is based on mutual trust, compatible core values, and similar depth in vision. We have succeeded in retaining some of the biggest refractory producers and consumers in Europe."</blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section section--tight" id="contact">
+  <div class="wrap contact-wrap">
+    <div class="reveal">
+      <span class="spec-label">Get in touch</span>
+      <div class="contact-lead">Let's talk refractory solutions for your facility.</div>
+      <a class="mail-link" href="mailto:info@asfourmr.com">info@asfourmr.com</a>
+    </div>
+    <div class="reveal">
+      <div class="contact-detail">
+        <div class="k">Office</div>
+        <div class="v">Kornaish El Nile, Al Tibbeen, Helwan, Egypt.<br>P.O. Box 47, Helwan</div>
+      </div>
+      <div class="contact-detail">
+        <div class="k">Telephone / Fax</div>
+        <div class="v">02-25 444 674<br>02-25 444 696<br>02-25 444 053<br>Fax: 02-25 444 673</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-brand">
+      <img src="https://asfourmr.com/wp-content/uploads/2024/01/cropped-456-1-1-270x270.png" alt="Asfour M&amp;R logo">
+      <span>Asfour for Mining &amp; Refractories · Est. 1980</span>
+    </div>
+    <span>www.asfourmr.com</span>
+  </div>
+</footer>
+
+<a class="wa-fab" href="https://wa.me/201005468877" target="_blank" rel="noopener" aria-label="Message us on WhatsApp">
+  <svg viewBox="0 0 32 32" fill="#ffffff"><path d="M16.001 3C9.107 3 3.5 8.607 3.5 15.5c0 2.44.69 4.72 1.885 6.66L3 29l7.02-2.343A12.44 12.44 0 0 0 16 28c6.894 0 12.5-5.607 12.5-12.5S22.895 3 16.001 3zm0 22.75a10.2 10.2 0 0 1-5.436-1.564l-.39-.238-4.166 1.391 1.407-4.06-.255-.402A10.2 10.2 0 0 1 5.75 15.5c0-5.66 4.591-10.25 10.251-10.25 5.659 0 10.249 4.59 10.249 10.25S21.66 25.75 16.001 25.75zm5.616-7.678c-.308-.154-1.82-.899-2.102-1.001-.282-.103-.487-.154-.692.154-.205.307-.795 1.001-.975 1.206-.179.205-.359.231-.667.077-.308-.154-1.298-.478-2.473-1.524-.914-.815-1.531-1.822-1.71-2.13-.179-.308-.019-.474.135-.627.138-.138.308-.36.462-.539.154-.18.205-.308.308-.513.103-.205.051-.385-.026-.539-.077-.154-.692-1.667-.949-2.284-.25-.6-.504-.519-.692-.529-.179-.008-.384-.01-.589-.01-.205 0-.539.077-.821.385-.282.308-1.077 1.052-1.077 2.566 0 1.514 1.103 2.977 1.257 3.182.154.205 2.172 3.318 5.263 4.654.735.317 1.309.507 1.756.649.738.235 1.41.202 1.941.122.592-.088 1.82-.744 2.077-1.463.257-.719.257-1.335.18-1.463-.077-.128-.282-.205-.59-.36z"/></svg>
+</a>
+
+<script>
+// tab filter
+const tabs = document.querySelectorAll('.tab');
+const cards = document.querySelectorAll('#cardGrid .card');
+tabs.forEach(tab=>{
+  tab.addEventListener('click',()=>{
+    tabs.forEach(t=>t.classList.remove('active'));
+    tab.classList.add('active');
+    const f = tab.dataset.filter;
+    cards.forEach(c=>{
+      c.classList.toggle('product-hide', f!=='all' && c.dataset.cat!==f);
+    });
+  });
+});
+
+// scroll reveal
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+},{threshold:0.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// heat rail progress
+const marker = document.getElementById('railMarker');
+function updateRail(){
+  const h = document.documentElement;
+  const scrolled = h.scrollTop / (h.scrollHeight - h.clientHeight);
+  marker.style.top = (scrolled*100)+'%';
+}
+document.addEventListener('scroll', updateRail);
+updateRail();
+</script>
+</body>
+</html>
